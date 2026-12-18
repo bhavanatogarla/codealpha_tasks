@@ -1,17 +1,31 @@
-# CodeAlpha Task 2
+# CodeAlpha - FAQ Chatbot
 
-## Project Name
+## Features
+- Chat-style interface
+- FAQ question and answer dataset
+- Text preprocessing and TF-IDF vectorization
+- Cosine similarity to find the closest FAQ
+- A fallback message for unrelated questions
 
-Enter your task name here.
+## Run on Windows
+1. Install Python 3.10 or newer.
+2. Open Command Prompt inside this folder.
+3. Create a virtual environment:
+   `py -m venv venv`
+4. Activate it:
+   `venv\Scripts\activate`
+5. Install packages:
+   `python -m pip install -r requirements.txt`
+6. Start the application:
+   `python -m streamlit run app.py`
 
-## Description
+## Customize
+Open `app.py` and add your own question-answer dictionaries to the `FAQS` list.
+Keep each item in this format:
+`{"question": "Your question?", "answer": "Your answer."}`
 
-This project is completed as part of the CodeAlpha Internship.
-
-## Technologies Used
-
-Mention your technologies here.
-
-## Output
-
-Add project screenshots here.
+## Concepts used
+- NLP (Natural Language Processing)
+- TF-IDF
+- Cosine similarity
+- Streamlit
